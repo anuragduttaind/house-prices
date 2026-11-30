@@ -5,6 +5,7 @@ Predict house prices with linear regression. The model explains about 65% of the
 <p align="center">
   <img src="images/actual-vs-predicted.png" alt="Actual vs predicted house prices" width="600">
 </p>
+
 ## Overview
 
 The data is a housing dataset with 545 houses and 13 columns, with no missing values. The target is `price`. The features include area, bedrooms, bathrooms, stories, parking, yes/no columns such as main road access and air conditioning, and furnishing status. Categorical columns are one-hot encoded and a linear regression model is trained on 80% of the data.
@@ -35,6 +36,7 @@ Limitation: linear regression assumes a straight-line relationship, and the plot
 <p align="center">
   <img src="images/area-vs-price.png" alt="Area vs actual and predicted price" width="600">
 </p>
+
 ## Project structure
 
 ```
@@ -46,7 +48,6 @@ Limitation: linear regression assumes a straight-line relationship, and the plot
 │   └── area-vs-price.png
 ├── notebooks/
 │   └── house-price-prediction.ipynb
-├── LICENSE
 ├── README.md
 └── requirements.txt
 ```
